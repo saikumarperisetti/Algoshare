@@ -1,0 +1,2 @@
+# Algoshare
+An example application
